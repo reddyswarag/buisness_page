@@ -1,30 +1,48 @@
 body{
-    margin:20px;
-    background-color:#222a68;
+    background: linear-gradient(#00509d,#00296b);
+    min-height: 100vh;
+    min-width: 100vw;
+    padding: 20px 20px 20px 20px;
 }
 
-.card{
-    width:60%;
+.titles-and-headings{
+    /* font */
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 419;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+    color: white;
+    text-shadow: 0px 20px 30px black ;
+    text-align: start;
+    padding: 20px 20px 20px 20px;
+}
+
+#title{
     display:flex;
-    padding:20px;
-    justify-content: space-around;
-    margin: 40px auto 40px auto;
-    border-bottom: 9px solid#755fcf;
-    background-color: #ddebf8;
-    text-decoration: solid 3px #2b2839;
-}
-.profile_pic{
-    width: 150px;
+    width:400px;
+    margin: 20px auto 20px auto;
+    padding: 0;
 }
 
-.italic{
-    font-style: italic;
+#education{
+    display: flex;
+    flex-direction:column;
 }
 
-/* .border{
-    border: dotted 2px blueviolet;
-} */
+.department{
+    color:beige;
+}
 
-article{
-    text-align: center;
+.uni-link{
+    color:bisque;
+}
+
+.description{
+    padding: 10px 10px 10px 50px;
+    color: white;
+}
+.hover:hover{
+    text-shadow: 0px 4px 30px white;
+    padding-left: 30px;
 }
